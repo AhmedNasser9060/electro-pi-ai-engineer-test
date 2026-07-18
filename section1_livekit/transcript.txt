@@ -1,0 +1,80 @@
+﻿Electro Pi AI Engineer Technical Test
+Section 1 — LiveKit Agents
+Tool-Calling Demonstration
+
+Execution mode:
+LiveKit console mode with text input/output.
+
+Implementation note:
+STT and TTS are represented by text I/O for this demonstration.
+The Gemini LLM and LiveKit function-tool calling are real.
+
+==================================================
+Test 1 — Existing order
+==================================================
+
+User:
+What is the status of order 1001?
+
+System log:
+[TOOL INVOKED] get_order_status(order_id=1001)
+
+Tool result:
+Order 1001 is out for delivery. Estimated arrival: 20 minutes.
+
+Agent:
+Your order 1001 is out for delivery. Estimated arrival: 20 minutes.
+
+==================================================
+Test 2 — Existing order with a different status
+==================================================
+
+User:
+Check order 1002.
+
+System log:
+[TOOL INVOKED] get_order_status(order_id=1002)
+
+Tool result:
+Order 1002 is being prepared. Estimated arrival: 35 minutes.
+
+Agent:
+Order 1002 is being prepared. Estimated arrival: 35 minutes.
+
+==================================================
+Test 3 — Unknown order
+==================================================
+
+User:
+What is the status of order 9999?
+
+System log:
+[TOOL INVOKED] get_order_status(order_id=9999)
+
+Tool result:
+No order was found with ID 9999. Ask the user to check the order ID.
+
+Agent:
+I'm sorry, but I couldn't find an order with ID 9999.
+Please double-check the order ID and try again.
+
+==================================================
+Test 4 — Question that does not require a tool
+==================================================
+
+User:
+What kind of assistant are you?
+
+System log:
+No function tool was invoked.
+
+Agent:
+I am a friendly customer support assistant for a food delivery application.
+How can I help you today?
+
+==================================================
+Result
+==================================================
+
+The LLM correctly decides when the order-status tool is required.
+It avoids inventing order data and handles unknown order IDs explicitly.

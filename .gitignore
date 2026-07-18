@@ -6,3 +6,5 @@ __pycache__/
 models/
 vector_store/
 results/
+
+!.env.example

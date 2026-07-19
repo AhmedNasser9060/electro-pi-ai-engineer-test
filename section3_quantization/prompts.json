@@ -1,0 +1,22 @@
+﻿[
+  {
+    "id": 1,
+    "prompt": "Explain retrieval-augmented generation to a junior software engineer in exactly three concise sentences."
+  },
+  {
+    "id": 2,
+    "prompt": "Write a Python function with type hints that checks whether an order ID is a non-empty string containing digits only. Include one short usage example."
+  },
+  {
+    "id": 3,
+    "prompt": "A service handles 120 requests per minute. Its capacity is increased by 25 percent. Calculate the new capacity and briefly show the reasoning."
+  },
+  {
+    "id": 4,
+    "prompt": "Summarize this policy in two bullet points: Customers may cancel without a fee only while an order is pending. After acceptance, cancellation requires support review."
+  },
+  {
+    "id": 5,
+    "prompt": "Give three practical recommendations for deploying a small language model as a production API with limited GPU memory."
+  }
+]

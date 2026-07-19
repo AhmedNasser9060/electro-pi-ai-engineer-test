@@ -1,0 +1,9 @@
+﻿.venv
+.git
+__pycache__
+*.pyc
+.env
+.env.*
+section1_livekit
+section2_rag
+section3_quantization

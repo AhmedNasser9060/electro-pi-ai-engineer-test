@@ -1,0 +1,172 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "created_at": "2026-07-20 01:14:28",
+  "environment": {
+    "platform": "Windows-10-10.0.26100-SP0",
+    "python": "3.11.9",
+    "pytorch": "2.11.0+cu130",
+    "pytorch_cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "gpu_total_memory_gib": 7.995
+  },
+  "modes": {
+    "fp16": {
+      "mode": "fp16",
+      "load_seconds": 767.308,
+      "ram_before_load_gib": 0.685,
+      "ram_after_load_gib": 0.895,
+      "ram_load_delta_gib": 0.21,
+      "peak_process_ram_gib": 1.663,
+      "gpu_before_load": {
+        "allocated_gib": 0.0,
+        "reserved_gib": 0.0,
+        "free_gib": 6.94,
+        "total_gib": 7.995
+      },
+      "gpu_after_load": {
+        "allocated_gib": 2.875,
+        "reserved_gib": 2.932,
+        "free_gib": 4.009,
+        "total_gib": 7.995
+      },
+      "maximum_peak_gpu_memory_gib": 2.894,
+      "average_tokens_per_second": 21.241,
+      "prompts": [
+        {
+          "id": 1,
+          "prompt": "Explain retrieval-augmented generation to a junior software engineer in exactly three concise sentences.",
+          "response": "Retrieval-Augmented Generation (RAG) is an approach that combines machine learning models with external knowledge sources like databases or search engines. It allows for generating text by first retrieving relevant information from these sources, then using this data to inform the model's output. This method enhances generative models' ability to produce coherent and contextually appropriate responses.",
+          "input_tokens": 47,
+          "generated_tokens": 71,
+          "elapsed_seconds": 3.3736,
+          "tokens_per_second": 21.046,
+          "peak_gpu_memory_gib": 2.891,
+          "process_ram_gib": 1.662
+        },
+        {
+          "id": 2,
+          "prompt": "Write a Python function with type hints that checks whether an order ID is a non-empty string containing digits only. Include one short usage example.",
+          "response": "```python\ndef validate_order_id(order_id: str) -> bool:\n    \"\"\"\n    Checks if the provided order ID is a non-empty string consisting solely of digits.\n    \n    Args:\n        order_id (str): The order ID to be validated.\n\n    Returns:\n        bool: True if the order ID is valid, False otherwise.\n    \"\"\"\n    return isinstance(order_id, str) and order_id.isdigit() and len(order_id) > 0\n\n# Usage example\nif __name__ == \"__main__\":\n    test_order_ids = [\"12345\", \"abcde\", \"\", \"98765\"]",
+          "input_tokens": 57,
+          "generated_tokens": 128,
+          "elapsed_seconds": 6.0471,
+          "tokens_per_second": 21.167,
+          "peak_gpu_memory_gib": 2.894,
+          "process_ram_gib": 1.662
+        },
+        {
+          "id": 3,
+          "prompt": "A service handles 120 requests per minute. Its capacity is increased by 25 percent. Calculate the new capacity and briefly show the reasoning.",
+          "response": "To calculate the new capacity after increasing it by 25%, we first need to determine what 25% of the original capacity is, then add that amount to the original capacity.\n\nThe original capacity is 120 requests per minute.\n\nFirst, let's find out how much 25% of 120 is:\n\\[ \\text{Increase} = 120 \\times \\frac{25}{100} = 120 \\times 0.25 = 30 \\]\n\nNow, we add this increase to the original capacity:\n\\[ \\text{New Capacity}",
+          "input_tokens": 60,
+          "generated_tokens": 128,
+          "elapsed_seconds": 6.0011,
+          "tokens_per_second": 21.329,
+          "peak_gpu_memory_gib": 2.894,
+          "process_ram_gib": 1.662
+        },
+        {
+          "id": 4,
+          "prompt": "Summarize this policy in two bullet points: Customers may cancel without a fee only while an order is pending. After acceptance, cancellation requires support review.",
+          "response": "- Customers can cancel orders without charge during the pending status.\n- Cancellations after order acceptance require approval by customer support.",
+          "input_tokens": 60,
+          "generated_tokens": 26,
+          "elapsed_seconds": 1.2197,
+          "tokens_per_second": 21.316,
+          "peak_gpu_memory_gib": 2.89,
+          "process_ram_gib": 1.662
+        },
+        {
+          "id": 5,
+          "prompt": "Give three practical recommendations for deploying a small language model as a production API with limited GPU memory.",
+          "response": "1. **Use Model Compression Techniques**: Utilize techniques like pruning, quantization, or knowledge distillation to reduce the size of your model without significantly compromising its performance. This is crucial when working within limited GPU memory constraints.\n\n2. **Optimize Input Data Preprocessing**: Ensure that your input data preprocessing steps are efficient and do not consume excessive GPU resources. For instance, if you're using image processing models, consider preloading images into RAM rather than loading them one by one during inference.\n\n3. **Implement Batch Processing**: Instead of processing each request individually, batch multiple requests together before sending them to the model. This reduces the overhead",
+          "input_tokens": 48,
+          "generated_tokens": 128,
+          "elapsed_seconds": 5.9958,
+          "tokens_per_second": 21.348,
+          "peak_gpu_memory_gib": 2.893,
+          "process_ram_gib": 1.663
+        }
+      ]
+    },
+    "4bit": {
+      "mode": "4bit",
+      "load_seconds": 3.178,
+      "ram_before_load_gib": 1.662,
+      "ram_after_load_gib": 1.703,
+      "ram_load_delta_gib": 0.041,
+      "peak_process_ram_gib": 1.704,
+      "gpu_before_load": {
+        "allocated_gib": 0.009,
+        "reserved_gib": 2.879,
+        "free_gib": 4.032,
+        "total_gib": 7.995
+      },
+      "gpu_after_load": {
+        "allocated_gib": 1.083,
+        "reserved_gib": 2.912,
+        "free_gib": 3.999,
+        "total_gib": 7.995
+      },
+      "maximum_peak_gpu_memory_gib": 1.113,
+      "average_tokens_per_second": 12.538,
+      "prompts": [
+        {
+          "id": 1,
+          "prompt": "Explain retrieval-augmented generation to a junior software engineer in exactly three concise sentences.",
+          "response": "Retrieval-Augmented Generation is a technique where a model first retrieves relevant information from external knowledge sources, such as databases or semantic web services, before generating new text. This approach enhances the quality of generated content by leveraging pre-existing data.",
+          "input_tokens": 47,
+          "generated_tokens": 49,
+          "elapsed_seconds": 3.8756,
+          "tokens_per_second": 12.643,
+          "peak_gpu_memory_gib": 1.112,
+          "process_ram_gib": 1.704
+        },
+        {
+          "id": 2,
+          "prompt": "Write a Python function with type hints that checks whether an order ID is a non-empty string containing digits only. Include one short usage example.",
+          "response": "```python\nfrom typing import TypeVar, Protocol\n\n# Define a protocol for checking if a value is a string of digits\nOrderIDProtocol = TypeVar(\"OrderIDProtocol\", bound=\"str\")\n\ndef is_order_id(order_id: OrderIDProtocol) -> bool:\n    \"\"\"\n    Checks if the provided order ID is a non-empty string consisting solely of digits.\n    \n    Parameters:\n        order_id (str): The order ID to check.\n\n    Returns:\n        bool: True if the order ID meets the criteria, False otherwise.\n    \"\"\"\n    return isinstance(order_id, str) and order_id.isdigit() and len(order_id)",
+          "input_tokens": 57,
+          "generated_tokens": 128,
+          "elapsed_seconds": 10.3092,
+          "tokens_per_second": 12.416,
+          "peak_gpu_memory_gib": 1.113,
+          "process_ram_gib": 1.704
+        },
+        {
+          "id": 3,
+          "prompt": "A service handles 120 requests per minute. Its capacity is increased by 25 percent. Calculate the new capacity and briefly show the reasoning.",
+          "response": "To calculate the new capacity after increasing it by 25%, follow these steps:\n\n1. **Determine the original capacity**: The original capacity of the service is given as 120 requests per minute.\n\n2. **Calculate the increase in capacity**:\n   - A 25% increase on 120 requests can be calculated as \\( 120 \\times 0.25 = 30 \\) additional requests per minute.\n\n3. **Add the increase to the original capacity**:\n   - New capacity = Original capacity + Increase\n   - New capacity = 120 + 3",
+          "input_tokens": 60,
+          "generated_tokens": 128,
+          "elapsed_seconds": 10.1279,
+          "tokens_per_second": 12.638,
+          "peak_gpu_memory_gib": 1.113,
+          "process_ram_gib": 1.704
+        },
+        {
+          "id": 4,
+          "prompt": "Summarize this policy in two bullet points: Customers may cancel without a fee only while an order is pending. After acceptance, cancellation requires support review.",
+          "response": "- Customers can cancel orders without charge during the pending status.\n- Cancellations after order acceptance require a support review before being processed.",
+          "input_tokens": 60,
+          "generated_tokens": 28,
+          "elapsed_seconds": 2.2463,
+          "tokens_per_second": 12.465,
+          "peak_gpu_memory_gib": 1.113,
+          "process_ram_gib": 1.704
+        },
+        {
+          "id": 5,
+          "prompt": "Give three practical recommendations for deploying a small language model as a production API with limited GPU memory.",
+          "response": "1. **Optimize Model Architecture**: Start by optimizing your model architecture to reduce its size without compromising performance. Techniques like pruning, quantization, or using smaller models that can be adapted to fit within the available GPU memory.\n\n2. **Use Efficient Inference Methods**: Implement efficient inference methods such as dynamic batching, which allows you to process data in smaller chunks rather than loading entire batches into memory at once. This reduces the amount of data transferred between the CPU and GPU.\n\n3. **Implement Batch Processing**: Design your API to handle batch processing where possible. This means accepting multiple requests simultaneously and processing them together on the GPU. This approach",
+          "input_tokens": 48,
+          "generated_tokens": 128,
+          "elapsed_seconds": 10.2175,
+          "tokens_per_second": 12.528,
+          "peak_gpu_memory_gib": 1.113,
+          "process_ram_gib": 1.704
+        }
+      ]
+    }
+  }
+}

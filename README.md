@@ -1,4 +1,77 @@
-﻿
+﻿# Electro Pi AI Engineer Technical Test
+
+This repository contains the four practical sections of the Electro Pi
+AI Engineer technical assessment.
+
+## Project structure
+
+- `section1_livekit` — LiveKit agent with real LLM tool calling
+- `section2_rag` — LangChain RAG pipeline with citations
+- `section3_quantization` — FP16 versus 4-bit NF4 benchmark
+- `section4_deployment` — FastAPI, streaming, Docker, and load testing
+
+## Section 1 — LiveKit Agents
+
+A minimal food-delivery customer-support agent built with the LiveKit Agents
+Python SDK and Gemini.
+
+The agent runs locally in LiveKit console text mode. Text input/output represents
+the STT and TTS sides of the pipeline, while the LLM and function-tool calling
+are real.
+
+### Features
+
+- LiveKit `AgentSession`
+- Customer-support system persona
+- Gemini LLM
+- `get_order_status(order_id)` function tool
+- Mock order database
+- Explicit handling for unknown order IDs
+- Transcript proving that the LLM invoked the tool
+
+### Install
+
+~~~powershell
+python -m pip install -r section1_livekit\requirements.txt
+~~~
+
+### Environment setup
+
+Copy the example environment file:
+
+~~~powershell
+Copy-Item .env.example .env.local
+~~~
+
+Add a valid Gemini API key to `.env.local`:
+
+~~~text
+GOOGLE_API_KEY=your_api_key_here
+~~~
+
+The real `.env.local` file is ignored by Git and must not be committed.
+
+### Run
+
+~~~powershell
+python section1_livekit\agent.py console --text
+~~~
+
+### Example prompts
+
+~~~text
+What is the status of order 1001?
+Check order 1002.
+What is the status of order 9999?
+What kind of assistant are you?
+~~~
+
+### Documentation
+
+- Tool-calling evidence: `section1_livekit/transcript.txt`
+- Barge-in, tool safety, and limitations: `section1_livekit/NOTES.md`
+
+
 ## Section 2 — LangChain RAG
 
 A small retrieval-augmented generation pipeline over three QuickBite Markdown
@@ -146,3 +219,4 @@ python section4_deployment/load_test.py
 - `section4_deployment/LOAD_TEST_RESULTS.md`
 - `section4_deployment/load_test_results.json`
 - `section4_deployment/NOTES.md`
+
